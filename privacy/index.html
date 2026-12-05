@@ -3,28 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F6F4EF">
 <title>Ritmo - Privacy</title>
-<style>
-:root{--bg:#fff;--fg:#1f1b24;--dim:#5f5a68;--ac:#9a2f6b;--card:#f7f2f6;--ln:#ddd5dc}
-@media (prefers-color-scheme:dark){:root{--bg:#17141a;--fg:#efe9f0;--dim:#a9a2b1;--ac:#e08bbb;--card:#221e26;--ln:#38323d}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:46rem;margin:0 auto;padding:1rem 1rem 3rem}
-h1{font-size:1.8rem;margin:.6rem 0 .2rem}h2{font-size:1.15rem;margin:1.6rem 0 .4rem}
-p,li{margin:.4rem 0}ul{padding-left:1.2rem}
-a{color:var(--ac)}.dim{color:var(--dim);font-size:.9rem}
-nav.lang{display:flex;flex-wrap:wrap;gap:.4rem;margin:.5rem 0 1rem}
-nav.lang a{border:1px solid var(--ln);border-radius:999px;padding:.15rem .75rem;text-decoration:none;color:var(--fg);font-size:.9rem}
-nav.lang a:hover{border-color:var(--ac)}
-.card{background:var(--card);border-radius:12px;padding:1rem 1.2rem;margin:1rem 0}
-.lang-sec{display:none}.lang-sec:target{display:block}
-body:not(:has(.lang-sec:target)) .lang-sec.dflt{display:block}
-</style>
+<link rel="canonical" href="https://ritmoapp.it/privacy/">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
+<body class="legal">
+<header class="top"><div class="wrap"><a class="brand" href="/"><svg viewBox="0 0 108 108" aria-hidden="true"><rect width="108" height="108" rx="28" fill="#B4532A"/><path d="M54,30 A24,24 0 1 1 30,54" fill="none" stroke="#F6F4EF" stroke-width="8" stroke-linecap="round"/><circle cx="37" cy="37" r="6" fill="#F6F4EF"/></svg>Ritmo</a><nav class="nav" aria-label="Menu"><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="/termini/">Termini</a></nav></div></header>
 <main>
-<nav class="lang" aria-label="Language"><a href="#it" hreflang="it">Italiano</a><a href="#en" hreflang="en">English</a></nav>
+<nav class="lang-switch" aria-label="Language"><a href="#it" hreflang="it">Italiano</a><a href="#en" hreflang="en">English</a></nav>
 <section id="it" lang="it" class="lang-sec dflt">
 <h1>Informativa sulla privacy</h1>
 <p class="dim">Ritmo &middot; Ultimo aggiornamento: 2026-12-05</p>
@@ -39,8 +29,8 @@ body:not(:has(.lang-sec:target)) .lang-sec.dflt{display:block}
 <h2>1. In short</h2><div class="card"><ul><li>No account, no developer server, no tracking, no ads: your data stays on your phone.</li><li>The app does not have the permission to access the Internet: it cannot send your data to anyone.</li><li>The database is encrypted on the phone. You can protect the app with fingerprint or screen lock.</li><li>Health Connect is optional, read-only, and the data read stays on your phone.</li><li>Ritmo is a wellness app, not a medical device, and gives no diagnoses.</li></ul></div><h2>2. Data the app handles</h2><p>Only what you enter or choose to connect: period dates and flow, symptoms, mood, notes, temperature, medications and reminders, any pregnancy and intimacy data, lab results (values and, if you wish, a photo) and settings. This is health data and therefore particularly sensitive: we handle it only locally, in the app's private storage, and only to show you your calendar, estimates and reports. The developer does not receive it and cannot read it.</p><h2>3. No network, no tracking</h2><p>Ritmo does not declare the INTERNET permission and contains no analytics, crash reporting, advertising SDKs or advertising IDs. There is no profiling, and we neither sell nor share personal data. Purchases of Ritmo Pro go through Google Play, which handles payment data under its own policy; the app receives only the purchase result from Google Play.</p><h2>4. Health Connect (optional)</h2><p>If you turn it on, Ritmo reads from Health Connect, read-only and only for the types you allow one by one: sleep, resting heart rate, body and skin temperature, heart rate variability. It starts from the last 30 days. Periodic background reading needs a separate permission that you can deny: without it nothing is read in the background. The data read is stored only on the phone, used to show trends next to your cycle, and is never used for advertising, sold or transferred to third parties. Ritmo does not write to Health Connect. You can revoke each permission in Health Connect settings and erase all the app's data from its Privacy tab. Use of information received from Health Connect complies with the <a href="https://developer.android.com/health-and-fitness/guides/health-connect/develop/policy">Google Play User Data policy for Health Connect</a>, including its Limited Use requirements.</p><h2>5. Other on-device features</h2><ul><li>Bluetooth thermometer: if you pair one, the app uses Bluetooth only to find it and read its measurements; it does not use location (on Android 11 and earlier the system requires the location permission for Bluetooth scanning alone, and the app does not use it to locate you).</li><li>Lab result photos: picked with the system photo picker, stored encrypted in the app's private storage; text is read on the phone with ML Kit recognition, which works offline.</li><li>Notifications and reminders: generated on the phone; the exact alarm is used only for the pill and only if you allow it.</li><li>Fingerprint or screen lock: handled by the system; the app never sees or stores your biometric data.</li><li>Reading pregnancy cards aloud: uses your phone's text-to-speech engine.</li></ul><h2>6. Backup, export and changing phone</h2><p>The database is encrypted with a key kept in the phone's Keystore. Android Auto Backup includes only the encrypted database: in the cloud only when the backup is encrypted with your screen lock, and in a direct phone-to-phone transfer the same encrypted file; photos and the key are not included. On a different phone a restored database cannot be opened: to switch phones use the password-protected encrypted export from the Privacy tab and import it on the new one. The export is a file you create and keep. The PDF report for your visit is also generated by you: you share it with the app you choose, and from then on that app's policy applies.</p><h2>7. Your rights and control of your data</h2><p>The data is yours and on your phone: you can edit or delete it at any time. The Privacy tab lets you export and erase everything; uninstalling the app removes it from the phone. Since the developer holds no copy, they cannot view, recover or delete it on your behalf.</p><h2>8. Children</h2><p>The app is not aimed at people under 18 and does not knowingly collect data from minors.</p><h2>9. Changes</h2><p>If a future update changes how data is handled, we will update this page and the date above, and say so in the release notes.</p><h2>10. Contact</h2><p>For privacy questions use the contact email shown on Ritmo's Google Play listing.</p>
 <h2>11. Website and cookies</h2><p>This section covers only the ritmoapp.it website, not the app. The site is hosted by GitHub Pages (GitHub, Inc.), which receives your IP address to serve the pages. It uses no advertising or profiling cookies. It uses Google Analytics 4 (Google Ireland Ltd.) for aggregate visit statistics only if you accept it in the banner: before you choose, Google's script is not loaded and no cookies are stored. With your consent Google stores the _ga cookies (up to 14 months) and receives technical data such as pages viewed, browser, language and approximate country; Google Signals and ad personalisation are turned off. Your choice stays only in your browser (localStorage) and you can change it at any time: <a href="#en" data-consent-open>Cookie preferences</a>.</p>
 </section>
-<p class="dim"><a href="#" data-consent-open hidden>Preferenze cookie / Cookie preferences</a></p>
 </main>
+<footer><div class="wrap"><span>© 2026 Ritmo · ritmoapp.it</span><nav aria-label="Footer"><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="/termini/">Termini / Terms</a><a href="mailto:info@ritmoapp.it">info@ritmoapp.it</a><a href="#" data-consent-open hidden>Preferenze cookie / Cookie preferences</a></nav></div></footer>
 <script src="/assets/consent.js" data-ga="G-P7SJHKZ106" defer></script>
 </body>
 </html>

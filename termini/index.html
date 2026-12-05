@@ -3,28 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F6F4EF">
 <title>Ritmo - Termini d'uso</title>
-<style>
-:root{--bg:#fff;--fg:#1f1b24;--dim:#5f5a68;--ac:#9a2f6b;--card:#f7f2f6;--ln:#ddd5dc}
-@media (prefers-color-scheme:dark){:root{--bg:#17141a;--fg:#efe9f0;--dim:#a9a2b1;--ac:#e08bbb;--card:#221e26;--ln:#38323d}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:46rem;margin:0 auto;padding:1rem 1rem 3rem}
-h1{font-size:1.8rem;margin:.6rem 0 .2rem}h2{font-size:1.15rem;margin:1.6rem 0 .4rem}
-p,li{margin:.4rem 0}ul{padding-left:1.2rem}
-a{color:var(--ac)}.dim{color:var(--dim);font-size:.9rem}
-nav.lang{display:flex;flex-wrap:wrap;gap:.4rem;margin:.5rem 0 1rem}
-nav.lang a{border:1px solid var(--ln);border-radius:999px;padding:.15rem .75rem;text-decoration:none;color:var(--fg);font-size:.9rem}
-nav.lang a:hover{border-color:var(--ac)}
-.card{background:var(--card);border-radius:12px;padding:1rem 1.2rem;margin:1rem 0}
-.lang-sec{display:none}.lang-sec:target{display:block}
-body:not(:has(.lang-sec:target)) .lang-sec.dflt{display:block}
-</style>
+<link rel="canonical" href="https://ritmoapp.it/termini/">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
+<body class="legal">
+<header class="top"><div class="wrap"><a class="brand" href="/"><svg viewBox="0 0 108 108" aria-hidden="true"><rect width="108" height="108" rx="28" fill="#B4532A"/><path d="M54,30 A24,24 0 1 1 30,54" fill="none" stroke="#F6F4EF" stroke-width="8" stroke-linecap="round"/><circle cx="37" cy="37" r="6" fill="#F6F4EF"/></svg>Ritmo</a><nav class="nav" aria-label="Menu"><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="/termini/">Termini</a></nav></div></header>
 <main>
-<nav class="lang" aria-label="Language"><a href="#it" hreflang="it">Italiano</a><a href="#en" hreflang="en">English</a></nav>
+<nav class="lang-switch" aria-label="Language"><a href="#it" hreflang="it">Italiano</a><a href="#en" hreflang="en">English</a></nav>
 <section id="it" lang="it" class="lang-sec dflt">
 <h1>Termini d'uso</h1>
 <p class="dim">Ritmo &middot; Ultimo aggiornamento: 2026-12-05</p>
@@ -53,8 +43,8 @@ body:not(:has(.lang-sec:target)) .lang-sec.dflt{display:block}
 <h2>8. Changes</h2><p>If these terms change materially we will update this page and the date, and say so in the release notes. If you disagree you can stop using the app and cancel the subscription.</p>
 <h2>9. Governing law and contact</h2><p>Italian law applies, without prejudice to the consumer protection rules of your country of residence. For questions use the contact email shown on Ritmo's Google Play listing.</p>
 </section>
-<p class="dim"><a href="#" data-consent-open hidden>Preferenze cookie / Cookie preferences</a></p>
 </main>
+<footer><div class="wrap"><span>© 2026 Ritmo · ritmoapp.it</span><nav aria-label="Footer"><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="/termini/">Termini / Terms</a><a href="mailto:info@ritmoapp.it">info@ritmoapp.it</a><a href="#" data-consent-open hidden>Preferenze cookie / Cookie preferences</a></nav></div></footer>
 <script src="/assets/consent.js" data-ga="G-P7SJHKZ106" defer></script>
 </body>
 </html>
