@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Ritmo</title>
+<style>
+:root{--bg:#fff;--fg:#1f1b24;--dim:#5f5a68;--ac:#9a2f6b;--card:#f7f2f6;--ln:#ddd5dc}
+@media (prefers-color-scheme:dark){:root{--bg:#17141a;--fg:#efe9f0;--dim:#a9a2b1;--ac:#e08bbb;--card:#221e26;--ln:#38323d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:1rem 1rem 3rem}
+h1{font-size:1.8rem;margin:.6rem 0 .2rem}h2{font-size:1.15rem;margin:1.6rem 0 .4rem}
+p,li{margin:.4rem 0}ul{padding-left:1.2rem}
+a{color:var(--ac)}.dim{color:var(--dim);font-size:.9rem}
+nav.lang{display:flex;flex-wrap:wrap;gap:.4rem;margin:.5rem 0 1rem}
+nav.lang a{border:1px solid var(--ln);border-radius:999px;padding:.15rem .75rem;text-decoration:none;color:var(--fg);font-size:.9rem}
+nav.lang a:hover{border-color:var(--ac)}
+.card{background:var(--card);border-radius:12px;padding:1rem 1.2rem;margin:1rem 0}
+.lang-sec{display:none}.lang-sec:target{display:block}
+body:not(:has(.lang-sec:target)) .lang-sec.dflt{display:block}
+</style>
+</head>
+<body>
+<main>
+<nav class="lang" aria-label="Language"><a href="#it" hreflang="it">Italiano</a><a href="#en" hreflang="en">English</a></nav>
+<section id="it" lang="it" class="lang-sec dflt">
+<h1>Ritmo: ciclo e benessere</h1>
+<p>App Android per tenere il diario del ciclo e del benessere. I dati restano sul telefono: nessun account, nessun server, nessun tracciamento.</p>
+<div class="card"><ul><li><a href="privacy/#it">Informativa sulla privacy</a></li><li><a href="termini/#it">Termini d'uso</a></li></ul></div>
+<p class="dim">Ritmo è un'app di benessere, non un dispositivo medico, e non fa diagnosi.</p>
+</section>
+<section id="en" lang="en" class="lang-sec">
+<h1>Ritmo: cycle &amp; wellbeing</h1>
+<p>Android app to keep a diary of your cycle and wellbeing. Your data stays on your phone: no account, no server, no tracking.</p>
+<div class="card"><ul><li><a href="privacy/#en">Privacy policy</a></li><li><a href="termini/#en">Terms of use</a></li></ul></div>
+<p class="dim">Ritmo is a wellness app, not a medical device, and it does not diagnose.</p>
+</section>
+</main>
+</body>
+</html>
